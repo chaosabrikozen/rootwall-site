@@ -31,7 +31,7 @@ Other benefits of the club: quietness as a defence (when every provider does onl
 
 ## Status today
 
-Rootwall is designed, and its checker has been validated on real Microsoft Entra ID sign-in logs (October 2026). It has no customers yet and is looking for its first pilot with a financial firm and one of its providers. "Within the hour" is the design target, shown in hourly test windows.
+Rootwall's checker has been validated on real Microsoft Entra ID sign-in logs (October 2026). Rootwall is now inviting its founding members: financial firms and the providers that connect to them. "Within the hour" is the design target, shown in hourly test windows.
 
 ## Company
 
