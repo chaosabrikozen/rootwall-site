@@ -125,3 +125,6 @@ footer a{color:var(--muted);margin-right:16px}
 .pubs li a:hover{color:var(--or)}
 .pubs li span{font-size:14px;color:var(--muted)}
 @media (max-width:760px){.co{grid-template-columns:1fr}}
+/* Headline on two lines */
+.hl{font-size:clamp(21px,5.4vw,58px)}
+.hl span{display:block;white-space:nowrap}
