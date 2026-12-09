@@ -1,0 +1,7 @@
+# Rootwall
+
+> A membership program for cybersecurity. Technology alone will not fix cybersecurity; Rootwall adds accountability, as a club where firms and the providers that connect to their systems agree the rules.
+
+- [Full description](https://rootwall.ai/llms-full.txt)
+- [Common questions](https://rootwall.ai/faq)
+- Contact: info@rootwall.ai

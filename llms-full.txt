@@ -1,0 +1,38 @@
+# Rootwall
+
+> A membership program for cybersecurity. Running on the open Internet. Company: ROOTWALL.AI LTD, London (company number 12578817). Contact: info@rootwall.ai.
+
+## The problem
+
+Cybersecurity is a never-ending game. Attackers get a new tool, now AI; defenders answer with their own, now AI that fixes bugs; attackers find the next one, and round it goes, like burglars and police. Every generation of tools has made defence better, yet breaches keep growing. Technology alone has proved it cannot end the game.
+
+## Why now
+
+The speed of AI has made it clear that what we have is Swiss cheese, full of holes, not a solid defence. Before, we could still get by; at machine speed it is impossible. Without a reliable internet there is no agentic AI economy. An insecure internet is already slowing progress: according to an internal memo reported by Sky News in December 2026, HSBC paused non-mandatory technology changes to put all its technology effort into cyber resilience. Providers, and now their AI agents, come into a firm's systems through doors the firm opened for them; a third party is involved in 48% of breaches (Verizon Data Breach Investigations Report, 2026).
+
+## What Rootwall does
+
+Rootwall addresses cybersecurity from a different perspective: governance, in particular accountability, not more technology. It does it as a club.
+
+1. Members agree the rules. A firm and the providers that connect to its systems agree in advance what each connection may do. Providers are members too.
+2. Each side checks its own logs. A checker reads the firm's own logs where they sit and records whether each rule was kept. No logs and no personal data leave the firm.
+3. A broken rule is spotted within the hour and shared with the member concerned, so it can be put right. It stays on that member's record, which other members may ask to see.
+
+In a club it does not matter where a problem started: whatever reaches another member through you is yours to answer for. As in any club, members care about how they stand with the others.
+
+Other benefits of the club: quietness as a defence (when every provider does only what it agreed, even a little noise stands out); group defence (a CISO no longer defends alone); a network effect (a threat seen at one member protects every other member). Providers become part of the defence rather than a way in.
+
+## What Rootwall is not
+
+- Not a security operations centre: your team keeps its own detection.
+- Not a firewall or gateway: Rootwall never sits in your traffic.
+- Not an identity product: members already prove who they are; Rootwall records how they behave once they are in.
+- Not an AI agent platform: Rootwall does not build, host or run agents.
+
+## Status today
+
+Rootwall is designed, and its checker has been validated on real Microsoft Entra ID sign-in logs (October 2026). It has no customers yet and is looking for its first pilot with a financial firm and one of its providers. "Within the hour" is the design target, shown in hourly test windows.
+
+## Company
+
+Founded by Ramon Izaguirre, with over 25 years in cybersecurity, much of it inside financial firms. A small company, heavily supported by AI. To start a conversation, write one line to info@rootwall.ai.
