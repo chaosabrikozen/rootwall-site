@@ -4,11 +4,11 @@
 
 ## The problem
 
-Cybersecurity is a never-ending game. Attackers get a new tool, now AI; defenders answer with their own, now AI that fixes bugs; attackers find the next one, and round it goes, like burglars and police. Every generation of tools has made defence better, yet breaches keep growing. Technology alone has proved it cannot end the game.
+Cybersecurity is a never-ending game. Attackers get a new tool, now AI; defenders answer with their own, now AI that fixes bugs; attackers find the next one, and round it goes, like burglars and police. Every generation of tools has made defence better, yet breaches keep growing. Technology alone has not changed the trend.
 
 ## Why now
 
-The speed of AI has made it clear that what we have is Swiss cheese, full of holes, not a solid defence. Before, we could still get by; at machine speed it is impossible. Without a reliable internet there is no agentic AI economy. An insecure internet is already slowing progress: according to an internal memo reported by Sky News in December 2026, HSBC paused non-mandatory technology changes to put all its technology effort into cyber resilience. Providers, and now their AI agents, come into a firm's systems through doors the firm opened for them; a third party is involved in 48% of breaches (Verizon Data Breach Investigations Report, 2026).
+The speed of AI has made the gaps impossible to ignore. Before, defenders could still keep up; at machine speed, they cannot. Without a reliable internet there is no agentic AI economy. An insecure internet is already slowing progress: at least one major bank has reportedly paused new technology changes to put all its effort into cyber resilience. Providers, and now their AI agents, come into a firm's systems through doors the firm opened for them; a third party is involved in 48% of breaches (Verizon Data Breach Investigations Report, 2026).
 
 ## What Rootwall does
 
@@ -35,4 +35,4 @@ Rootwall is designed, and its checker has been validated on real Microsoft Entra
 
 ## Company
 
-Founded by Ramon Izaguirre, with over 25 years in cybersecurity, much of it inside financial firms. A small company, heavily supported by AI. To start a conversation, write one line to info@rootwall.ai.
+Rootwall is a London company founded by Ramon Izaguirre. Ramon has spent more than 25 years in cybersecurity, defending banks, insurers, asset managers, telecom operators, energy and media companies across Europe, North Africa and the Middle East. He founded The Hacking School in 2002, was chief technology officer of the security firm S21sec in 2003, and is a Certified Information Security Manager (CISM). Publications: Internet2.ai – The Cybersecurity Revolution (book, 2025), which argued that holding providers accountable deters attackers and from which Rootwall grew; An Implementation of a Birthday Attack in DNS Spoofing (Bugtraq, 2003); his first article, in a computer magazine, in 1987 at 17. Rootwall is a lean company, run with the help of AI. To start a conversation, write one line to info@rootwall.ai.
